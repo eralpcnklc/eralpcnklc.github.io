@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eralp Çinkılıç · Junior Game Developer</title>
+  <meta name="description" content="Eralp Çinkılıç, Junior Game Developer focused on Unity, C# and multiplayer gameplay programming.">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:wght@800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#work">Skip to projects</a>
+
+  <!-- ============ Hero: two fields meeting at half height ============ -->
+  <header class="hero">
+    <div class="hero-layer hero-layer--top">
+      <nav class="hero-nav" aria-label="Profiles">
+        <ul>
+          <li><a href="https://github.com/eralpcnklc" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/eralpcnklc" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+        <a class="btn" href="mailto:eralp.cnklc@gmail.com">Email me</a>
+      </nav>
+      <h1 class="hero-name lines">
+        <span class="line"><span data-line style="--i:0">Eralp</span></span>
+        <span class="line"><span data-line style="--i:1" lang="tr">Çinkılıç</span></span>
+      </h1>
+    </div>
+    <div class="hero-layer hero-layer--bottom">
+      <p class="hero-name lines" aria-hidden="true">
+        <span class="line"><span data-line style="--i:0">Eralp</span></span>
+        <span class="line"><span data-line style="--i:1" lang="tr">Çinkılıç</span></span>
+      </p>
+      <div class="hero-foot">
+        <p class="hero-role">Junior Game Developer | Unity, C#, Multiplayer</p>
+        <p class="hero-intro">Computer Engineering graduate (Trakya University, 2026) focused on Unity and multiplayer gameplay programming.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ Work index: ledger with preview ============ -->
+    <section id="work" class="ledger" aria-labelledby="work-title">
+      <div class="ledger-col">
+        <h2 id="work-title" class="h-small" data-reveal>Selected work</h2>
+        <ul class="ledger-rows" data-reveal>
+          <li><a href="#guitar-shop" data-preview="images/thumbs/4f4LtFgPIBw.jpg" data-alt="Guitar Shop: customers walking through the shop past the counter">
+            <span class="l-name">Guitar Shop</span><span class="l-kind">Co-op shop simulation</span><span class="l-year">In progress</span></a></li>
+          <li><a href="#paranoya" data-preview="images/thumbs/aIh5Hwh5qZg.jpg" data-alt="Paranoya: a flashlight lighting a desk in a decaying room">
+            <span class="l-name">Paranoya</span><span class="l-kind">4-player co-op horror</span><span class="l-year">2025</span></a></li>
+          <li><a href="#elementals" data-preview="images/elementals/elementals-1.jpg" data-alt="Elementals: a mage fights a lava boss">
+            <span class="l-name">Elementals</span><span class="l-kind">Multi-character adventure</span><span class="l-year">2024</span></a></li>
+          <li><a href="#other">
+            <span class="l-name">Smart Cane</span><span class="l-kind">AI navigation aid</span><span class="l-year">Term project</span></a></li>
+        </ul>
+      </div>
+      <figure class="ledger-preview" aria-hidden="true">
+        <img src="images/thumbs/4f4LtFgPIBw.jpg" alt="" width="1280" height="720" loading="lazy">
+      </figure>
+    </section>
+
+    <!-- ============ Project 1: Guitar Shop ============ -->
+    <section id="guitar-shop" class="project project--lead" aria-labelledby="gs-title">
+      <div class="project-head">
+        <h2 id="gs-title" class="h-display" data-reveal>Guitar Shop</h2>
+        <p class="meta" data-reveal>Co-op Shop Simulation · Unity, C#, Netcode for GameObjects · Work in progress</p>
+      </div>
+      <a class="video" href="https://youtu.be/4f4LtFgPIBw" data-yt="4f4LtFgPIBw" data-title="Guitar Shop gameplay video" data-reveal>
+        <img src="images/thumbs/4f4LtFgPIBw.jpg" alt="Guitar Shop: two customers walk through the shop past the checkout counter" width="1280" height="720" loading="lazy">
+        <span class="play"><span class="visually-hidden">Play the Guitar Shop gameplay video</span></span>
+      </a>
+      <div class="project-body">
+        <div class="project-aside" data-reveal>
+          <p class="lead">A co-op shop simulation where every item, shelf and sale stays consistent across players.</p>
+          <a class="btn" href="https://github.com/eralpcnklc/guitar-shop-code" target="_blank" rel="noopener">View code<span class="visually-hidden"> for Guitar Shop on GitHub</span></a>
+        </div>
+        <ul class="highlights" data-reveal>
+          <li><strong>Server-authoritative item and shelf systems:</strong> the host validates every request, so simultaneous actions never duplicate or lose items</li>
+          <li><strong>Customer AI with a state machine and NavMesh:</strong> browsing, slot reservation, price-based decisions, patience, checkout queue</li>
+          <li><strong>Ordering and delivery loop</strong> with host-side cost calculation</li>
+          <li><strong>Networked door, light switch,</strong> synced sales board and sound manager</li>
+          <li><strong>Gameplay rules in plain C# classes,</strong> covered with unit tests</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Project 2: Paranoya ============ -->
+    <section id="paranoya" class="project project--split" aria-labelledby="pa-title">
+      <a class="video" href="https://youtu.be/aIh5Hwh5qZg" data-yt="aIh5Hwh5qZg" data-title="Paranoya gameplay video" data-reveal>
+        <img src="images/thumbs/aIh5Hwh5qZg.jpg" alt="Paranoya: a flashlight lights a desk in a decaying room" width="1280" height="720" loading="lazy">
+        <span class="play"><span class="visually-hidden">Play the Paranoya gameplay video</span></span>
+      </a>
+      <div class="project-text">
+        <h2 id="pa-title" class="h-display" data-reveal>Paranoya</h2>
+        <p class="meta" data-reveal>4-player co-op horror game · Unity, C#, Photon Fusion · 2025 · Team of 4, built in 3 months</p>
+        <p class="lead" data-reveal>My role: the playable characters.</p>
+        <ul class="highlights" data-reveal>
+          <li>First-person camera attached to the head bone for natural head movement</li>
+          <li>Flashlight attached to the hand bone, swaying with movement to build tension</li>
+          <li>Fixed-camera accessibility option for players prone to motion sickness</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ Project 3: Elementals ============ -->
+    <section id="elementals" class="project project--split project--flip" aria-labelledby="el-title">
+      <div class="project-text">
+        <h2 id="el-title" class="h-display" data-reveal>Elementals</h2>
+        <p class="meta" data-reveal>Multi-character adventure game · Unity, C# · 2024 · Team of 4</p>
+        <p class="lead" data-reveal>My role: the playable characters.</p>
+        <p data-reveal>Level-based progression with multiple selectable playable characters; character balance and gameplay testing.</p>
+      </div>
+      <div class="gallery" data-reveal>
+        <a href="images/elementals/elementals-1.jpg" target="_blank" rel="noopener">
+          <img src="images/elementals/elementals-1.jpg" alt="Elementals: a blue-robed mage casts a wave attack at a horned lava boss in a volcanic cavern" width="1399" height="607" loading="lazy">
+        </a>
+        <a href="images/elementals/elementals-2.jpg" target="_blank" rel="noopener">
+          <img src="images/elementals/elementals-2.jpg" alt="Elementals: a red-armoured swordsman throws a fireball toward a sorcerer on a stone tower under a burning eye" width="1136" height="585" loading="lazy" style="object-position: 70% 50%">
+        </a>
+        <a href="images/elementals/elementals-3.jpg" target="_blank" rel="noopener">
+          <img src="images/elementals/elementals-3.jpg" alt="Elementals: a skeleton archer aims at a sand-robed fighter on a floating grass island in the sky" width="803" height="576" loading="lazy">
+        </a>
+        <a href="images/elementals/elementals-4.jpg" target="_blank" rel="noopener">
+          <img src="images/elementals/elementals-4.jpg" alt="Elementals: a white-haired archer in green faces the lava boss" width="1419" height="608" loading="lazy" style="object-position: 30% 50%">
+        </a>
+      </div>
+    </section>
+
+    <!-- ============ Other projects + skills ============ -->
+    <section id="other" class="pair">
+      <div class="pair-col" aria-labelledby="other-title">
+        <h2 id="other-title" class="h-small" data-reveal>Other projects</h2>
+        <h3 class="h-mid" data-reveal>Smart Cane</h3>
+        <p class="meta" data-reveal>Raspberry Pi, Python, YOLOv8-Nano, LIDAR · Team of 4, term project</p>
+        <p class="lead" data-reveal>An AI-assisted navigation aid for the visually impaired. It combined LIDAR distance data with object detection and real-time audio feedback over Bluetooth.</p>
+      </div>
+      <div class="pair-col" aria-labelledby="skills-title">
+        <h2 id="skills-title" class="h-small" data-reveal>Skills</h2>
+        <dl class="rows" data-reveal>
+          <div><dt>Unity</dt><dd>Engine</dd></div>
+          <div><dt>C#</dt><dd>Language</dd></div>
+          <div><dt>Netcode for GameObjects</dt><dd>Multiplayer</dd></div>
+          <div><dt>Photon Fusion</dt><dd>Multiplayer</dd></div>
+          <div><dt>NavMesh</dt><dd>AI navigation</dd></div>
+          <div><dt>Unity Test Runner</dt><dd>Testing</dd></div>
+          <div><dt>Git / Git LFS</dt><dd>Version control</dd></div>
+          <div><dt>Blender</dt><dd>Basic modeling</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Contact: the email as display type ============ -->
+  <footer class="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title" class="contact-title" data-reveal>Get in touch</h2>
+    <a class="contact-mail" href="mailto:eralp.cnklc@gmail.com" data-reveal>eralp.cnklc@<wbr>gmail.com</a>
+    <div class="contact-foot">
+      <p>© 2026 Eralp Çinkılıç</p>
+      <ul>
+        <li><a href="https://github.com/eralpcnklc" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/eralpcnklc" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
